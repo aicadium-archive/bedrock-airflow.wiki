@@ -1,4 +1,4 @@
-Welcome to the bedrock-airflow wiki!
+This tutorial explains how a user could interact with Bedrock API from his local console. Our airflow plugin example follows this tutorial from `Authentication` to `Training Pipelines - Run` to create the necessary hooks and operators for scheduling end-to-end jobs on Bedrock. Customers are free to customize the plugin according to their own airflow needs.
 
 # Authenticate
 
