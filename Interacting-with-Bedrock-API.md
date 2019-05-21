@@ -7,8 +7,7 @@ User can authenticate by providing a login token using `GET /v1/auth/login`
 ```
 curl -X GET \
   https://api.bdrk.ai/v1/auth/login \
-  -H 'Authorization: Basic *********' 
-  -H 'cache-control: no-cache'
+  --user user@bdrk.ai
 ```
 
 <details><summary>Response</summary>
