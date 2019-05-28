@@ -608,7 +608,7 @@ You can retrieve logs for a specific feature pipeline run using `/v1/feature_pip
 
 ```
 curl -X GET \
-  https://api.amoy.ai/v1/feature_pipeline_run/701b01b0-ab9c-4884-9f3b-e41689524332/log \
+  https://api.bdrk.ai/v1/feature_pipeline_run/701b01b0-ab9c-4884-9f3b-e41689524332/log \
   -H 'Authorization: Bearer *********' \
   -H 'Cache-Control: no-cache' \
 ```
