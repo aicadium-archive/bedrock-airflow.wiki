@@ -618,9 +618,18 @@ curl -X GET \
 You can retrieve artefact for a particular run using `/v1/artefact/{run_id}`
 
 ```
-curl -X GET \
+curl -L -X GET \
   https://api.bdrk.ai/v1/artefact/0496ff89-0951-4379-9e1e-edce6fbc868c \
   -H 'Authorization: Bearer *********' \
   -H 'Host: api.bdrk.ai' \
   -H 'cache-control: no-cache' \
+  -o 'model.zip'
 ```
+
+Then you can run
+
+```
+unzip model.zip
+```
+
+To get back the exact file(s) compressed inside.
