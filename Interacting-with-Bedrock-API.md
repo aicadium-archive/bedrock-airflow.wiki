@@ -30,11 +30,11 @@ This wiki page gives a standard user flow to use the Bedrock platform using APIs
 
 ## Create
 
-You can create a training pipeline from a private git repository using `POST /v1/pipeline`
+You can create a training pipeline from a private git repository using `POST /v1/training_pipeline`
 
 ```
 curl -X POST \
-  https://api.bdrk.ai/v1/pipeline/ \
+  https://api.bdrk.ai/v1/training_pipeline/ \
   -H 'Authorization: Bearer *********' \
   -H 'Cache-Control: no-cache' \
   -H 'Content-Type: application/json' \
@@ -114,7 +114,7 @@ curl -X GET \
 </p>
 </details>
 
-Now you can use create a training pipeline run using `POST /v1/pipeline/{pipeline_public_id}/run`
+Now you can use create a training pipeline run using `POST /v1/training_pipeline/{pipeline_public_id}/run`
 
 ```
 curl -X POST \
@@ -192,11 +192,11 @@ curl -X POST \
 </p>
 </details>
 
-You can get information about the training pipeline run, including its status using `GET /v1/run/{run_id}`
+You can get information about the training pipeline run, including its status using `GET /v1/training_run/{run_id}`
 
 ```
 curl -X GET \
-   https://api.bdrk.ai/v1/run/7ae126fb-7416-4953-9d90-234f241f9d94 \
+   https://api.bdrk.ai/v1/training_run/7ae126fb-7416-4953-9d90-234f241f9d94 \
   -H 'Authorization: Bearer *********' \
   -H 'Content-Type: application/json'
 ```
