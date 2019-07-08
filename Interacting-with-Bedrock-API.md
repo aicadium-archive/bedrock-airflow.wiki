@@ -400,6 +400,235 @@ curl -X GET \
 </p>
 </details>
 
+## Get all pipeline runs
+
+You can get the training pipeline run ids for a specific training pipeline using `GET /v1/training_pipeline/{pipeline_public_id}/run`
+
+```
+curl -X GET \
+  https://api.bdrk.ai/v1/training_pipeline/test-pipeline-1234-8f9f2302/run/ \
+  -H 'Authorization: Bearer *********' \
+  -H 'Cache-Control: no-cache' \
+```
+
+<details><summary>Response</summary>
+<p>
+
+```
+[
+    {
+        "entity_id": "ff9ac6c2-c629-440a-9be0-659425cafbb7",
+        "created_at": "Mon, 08 Jul 2019 09:29:02 GMT",
+        "updated_at": "Mon, 08 Jul 2019 09:29:02 GMT",
+        "pipeline": {
+            "entity_id": "e96e7b51-a581-4423-9189-89e5abbe6713",
+            "public_id": "test-pipeline-1234-8f9f2302",
+            "created_at": "Mon, 08 Jul 2019 09:28:50 GMT",
+            "updated_at": "Mon, 08 Jul 2019 09:28:50 GMT",
+            "pipeline_name": "test-pipeline-1234",
+            "pipeline_source": {
+                "commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+                "ref": "master",
+                "uri": "https://github.com/basisai/span-example.git"
+            },
+            "default_script_parameters": {
+                "ALPHA": "0.5",
+                "L1_RATIO": "0.5"
+            },
+            "secret_names": [
+                "DUMMY_SECRET_A",
+                "DUMMY_SECRET_B"
+            ],
+            "created_by": {
+                "entity_id": "bf4b365f-dee8-49f0-8739-0c577fa1f2ec",
+                "user_name": "auth0|5d00955130a44a0c63e35bc6",
+                "created_at": "Wed, 12 Jun 2019 06:02:38 GMT",
+                "updated_at": "Wed, 12 Jun 2019 06:02:38 GMT"
+            },
+            "config_file_path": "span.hcl"
+        },
+        "script_parameters": {
+            "ALPHA": "0.5",
+            "L1_RATIO": "0.5"
+        },
+        "metrics": {
+            "R2": 0.1167208017698459,
+            "MAE": 0.6304206944312697,
+            "RMSE": 0.8234937581487981,
+            "binary_classifier_chart": [
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.05
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.1
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.15000000000000002
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.2
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.25
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.30000000000000004
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.35000000000000003
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.4
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.45
+                },
+                {
+                    "fn": 0,
+                    "fp": 1010,
+                    "tn": 0,
+                    "tp": 254,
+                    "threshold": 0.5
+                },
+                {
+                    "fn": 2,
+                    "fp": 972,
+                    "tn": 38,
+                    "tp": 252,
+                    "threshold": 0.55
+                },
+                {
+                    "fn": 97,
+                    "fp": 268,
+                    "tn": 742,
+                    "tp": 157,
+                    "threshold": 0.6000000000000001
+                },
+                {
+                    "fn": 254,
+                    "fp": 1,
+                    "tn": 1009,
+                    "tp": 0,
+                    "threshold": 0.65
+                },
+                {
+                    "fn": 254,
+                    "fp": 0,
+                    "tn": 1010,
+                    "tp": 0,
+                    "threshold": 0.7000000000000001
+                },
+                {
+                    "fn": 254,
+                    "fp": 0,
+                    "tn": 1010,
+                    "tp": 0,
+                    "threshold": 0.75
+                },
+                {
+                    "fn": 254,
+                    "fp": 0,
+                    "tn": 1010,
+                    "tp": 0,
+                    "threshold": 0.8
+                },
+                {
+                    "fn": 254,
+                    "fp": 0,
+                    "tn": 1010,
+                    "tp": 0,
+                    "threshold": 0.8500000000000001
+                },
+                {
+                    "fn": 254,
+                    "fp": 0,
+                    "tn": 1010,
+                    "tp": 0,
+                    "threshold": 0.9
+                },
+                {
+                    "fn": 254,
+                    "fp": 0,
+                    "tn": 1010,
+                    "tp": 0,
+                    "threshold": 0.9500000000000001
+                }
+            ]
+        },
+        "resources": {
+            "cpu": "2000m",
+            "memory": "2Gi",
+            "ephemeral_storage": "8G"
+        },
+        "status": "Succeeded",
+        "environment": {
+            "entity_id": "e810a070-7a7f-429a-9768-39fef8ea49e1",
+            "public_id": "playground-production"
+        },
+        "run_source_commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+        "run_source": {
+            "commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+            "ref": "master",
+            "uri": "https://github.com/basisai/span-example.git"
+        },
+        "log_file_name": "ff9ac6c2-c629-440a-9be0-659425cafbb7_log.txt.gz",
+        "created_by": {
+            "entity_id": "bf4b365f-dee8-49f0-8739-0c577fa1f2ec",
+            "user_name": "auth0|5d00955130a44a0c63e35bc6",
+            "created_at": "Wed, 12 Jun 2019 06:02:38 GMT",
+            "updated_at": "Wed, 12 Jun 2019 06:02:38 GMT"
+        },
+        "config_file_path": "span.hcl"
+    }
+]
+```
+</p>
+</details>
+
+
 ## Retrieve logs
 You can retrieve logs for a specific training pipeline run using `/v1/training_run/{run_id}/log`
 
@@ -472,7 +701,7 @@ curl -X POST \
 </details>
 
 ## Run
-After creating a feature pipeline, user can create a run for a specific feature pipeline using `GET /v1/feature_pipeline/{pipeline_public_id}/run`. To run a pipeline, you need to have been assigned an `environment_public_id`. You can get the list of associated environments as shown in the tutorial earlier using `GET /v1/environment` 
+After creating a feature pipeline, user can create a run for a specific feature pipeline using `POST /v1/feature_pipeline/{pipeline_public_id}/run`. To run a pipeline, you need to have been assigned an `environment_public_id`. You can get the list of associated environments as shown in the tutorial earlier using `GET /v1/environment` 
 
 ```
 curl -X POST \
@@ -598,6 +827,150 @@ curl -X GET \
         "updated_at": "Tue, 14 May 2019 02:19:09 GMT"
     },
     "run_source_commit": "c3a042deb7285ad40665770f4951fcf8fde91046"
+}
+```
+</p>
+</details>
+
+
+# Batch scoring pipelines
+
+## Create
+Batch scoring pipelines are meant for creating and running batch score jobs. You can create a batch scoring pipeline from a private git repository using `POST /v1/batch_scoring_pipeline/`
+
+```
+curl -X POST \
+  https://api.bdrk.ai/v1/batch_scoring_pipeline/ \
+  -H 'Authorization: Bearer *********' \
+  -H 'Content-Type: application/json' \
+  -H 'cache-control: no-cache' \
+  -d '{
+	"name": "We will wine with winning wine 🍷!",
+	"uri": "https://github.com/basisai/span-example.git",
+	"ref": "master",
+	"username": "[GitHub user name]",
+	"password": "[Github token]",
+	"config_file_path": "span.hcl"
+}
+```
+
+<details><summary>Response</summary>
+<p>
+
+```
+{
+    "entity_id": "c168e792-5ff0-4dce-84b6-cd0f06cd7b0e",
+    "public_id": "we-will-wine-with-winning-wine-db8e72d6",
+    "created_at": "Mon, 08 Jul 2019 09:02:44 GMT",
+    "updated_at": "Mon, 08 Jul 2019 09:02:44 GMT",
+    "pipeline_name": "We will wine with winning wine 🍷!",
+    "pipeline_source": {
+        "commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+        "ref": "master",
+        "uri": "https://github.com/basisai/span-example.git"
+    },
+    "default_script_parameters": {
+        "SOURCE_TABLE": "source_table",
+        "TARGET_TABLE": "target_table"
+    },
+    "secret_names": [
+        "DUMMY_SECRET_E",
+        "DUMMY_SECRET_F"
+    ],
+    "created_by": {
+        "entity_id": "bf4b365f-dee8-49f0-8739-0c577fa1f2ec",
+        "user_name": "auth0|5d00955130a44a0c63e35bc6",
+        "created_at": "Wed, 12 Jun 2019 06:02:38 GMT",
+        "updated_at": "Wed, 12 Jun 2019 06:02:38 GMT"
+    },
+    "config_file_path": "span.hcl"
+}
+```
+</p>
+</details>
+
+## Run
+After creating a batch scoring pipeline, user can create a run for a specific batch scoring pipeline using `POST /v1/batch_scoring_pipeline/{pipeline_public_id}/run`. 
+
+To run a pipeline, you need to have been assigned an `environment_public_id`. You can get the list of associated environments as shown in the tutorial earlier using `GET /v1/environment`. You will also need to provide a training pipeline run id corresponding to the model you want to use for batch scoring job. You can get the training pipeline run ids for a specific training pipeline using `GET /v1/training_pipeline/{pipeline_public_id}/run` as shown in the training pipeline section.
+
+```
+curl -X POST \
+  https://api.bdrk.ai/v1/batch_scoring_pipeline/we-will-wine-with-winning-wine-db8e72d6/run/ \
+  -H 'Accept: */*' \
+  -H 'Authorization: Bearer *********' \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -d '{
+	"environment_public_id": "your-environment",
+	"training_pipeline_run_id": "your-training-pipeline-run-id"
+}'
+```
+<details><summary>Response</summary>
+<p>
+
+```
+{
+    "entity_id": "f062d853-a113-4d6d-8443-15cbdc269426",
+    "created_at": "Mon, 08 Jul 2019 09:39:01 GMT",
+    "updated_at": "Mon, 08 Jul 2019 09:39:01 GMT",
+    "pipeline": {
+        "entity_id": "c168e792-5ff0-4dce-84b6-cd0f06cd7b0e",
+        "public_id": "we-will-wine-with-winning-wine-db8e72d6",
+        "created_at": "Mon, 08 Jul 2019 09:02:44 GMT",
+        "updated_at": "Mon, 08 Jul 2019 09:02:44 GMT",
+        "pipeline_name": "We will wine with winning wine 🍷!",
+        "pipeline_source": {
+            "commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+            "ref": "master",
+            "uri": "https://github.com/basisai/span-example.git"
+        },
+        "default_script_parameters": {
+            "SOURCE_TABLE": "source_table",
+            "TARGET_TABLE": "target_table"
+        },
+        "secret_names": [
+            "DUMMY_SECRET_E",
+            "DUMMY_SECRET_F"
+        ],
+        "created_by": {
+            "entity_id": "bf4b365f-dee8-49f0-8739-0c577fa1f2ec",
+            "user_name": "auth0|5d00955130a44a0c63e35bc6",
+            "created_at": "Wed, 12 Jun 2019 06:02:38 GMT",
+            "updated_at": "Wed, 12 Jun 2019 06:02:38 GMT"
+        },
+        "config_file_path": "span.hcl"
+    },
+    "script_parameters": {
+        "SOURCE_TABLE": "source_table",
+        "TARGET_TABLE": "target_table"
+    },
+    "metrics": {},
+    "resources": {
+        "cpu": "2",
+        "memory": "4G",
+        "ephemeral_storage": "8G"
+    },
+    "status": "Accepted",
+    "environment": {
+        "entity_id": "e810a070-7a7f-429a-9768-39fef8ea49e1",
+        "public_id": "playground-production"
+    },
+    "run_source_commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+    "run_source": {
+        "commit": "ea7e7e44a6ba9493a1a1f0a941d8c66397ae4170",
+        "ref": "master",
+        "uri": "https://github.com/basisai/span-example.git"
+    },
+    "log_file_name": "f062d853-a113-4d6d-8443-15cbdc269426_log.txt.gz",
+    "created_by": {
+        "entity_id": "bf4b365f-dee8-49f0-8739-0c577fa1f2ec",
+        "user_name": "auth0|5d00955130a44a0c63e35bc6",
+        "created_at": "Wed, 12 Jun 2019 06:02:38 GMT",
+        "updated_at": "Wed, 12 Jun 2019 06:02:38 GMT"
+    },
+    "config_file_path": "span.hcl",
+    "training_pipeline_run_id": "ff9ac6c2-c629-440a-9be0-659425cafbb7"
 }
 ```
 </p>
